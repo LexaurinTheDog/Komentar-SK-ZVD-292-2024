@@ -862,7 +862,7 @@ Rozpätie pokuty je 1 000 až 100 000 eur. Pri určení výšky sa prihliada na 
 
 Odsek 3 umožňuje opakované ukladanie pokuty až do odstránenia nezákonného stavu – pokuta tak plní aj donucovaciu funkciu. Odsek 4 upravuje subjektívnu lehotu jedného roka od zistenia porušenia a objektívnu lehotu troch rokov od porušenia na začatie konania. Ide o prekluzívne lehoty, po ktorých uplynutí konanie nemožno začať. Pokuty sú príjmom štátneho rozpočtu (ods. 5).
 
-Ukladanie pokuty je fakultatívne („môže“). Popri pokute alebo namiesto nej možno pri neodstránení nedostatkov pristúpiť k výmazu podľa § 31 ods. 3; pri závažnom nedostatku je výmaz povinný a pokuta podľa § 32 ods. 1 písm. f) sa neukladá (§ 31 ods. 3 písm. a).
+Ukladanie pokuty je fakultatívne („môže“). Popri pokute alebo namiesto nej možno pri neodstránení nedostatkov pristúpiť k výmazu podľa § 31 ods. 3; pri závažnom nedostatku je výmaz povinný (§ 31 ods. 4) a pokuta podľa § 32 ods. 1 písm. f) sa neukladá (§ 31 ods. 3 písm. a).
 
 Príklad: Ministerstvo 10. marca 2026 zistí, že autorizovaná inštitúcia v októbri 2025 neoznámila konanie skúšky. Konanie o pokute musí začať najneskôr 10. marca 2027; ak by sa o porušení dozvedelo až v roku 2029, bolo by už po uplynutí trojročnej objektívnej lehoty.
 
